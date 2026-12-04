@@ -72,3 +72,5 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+## Lecture Practice
+This section contains practice work for the Version Control, Git, and GitHub lecture.
